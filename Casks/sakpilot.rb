@@ -1,6 +1,6 @@
 cask "sakpilot" do
-  version "0.0.19"
-  sha256 "7b1bee8bd5fabcfc66c1ae504f4f1cc0e233165dc9aaea63d0607e93abbdcbe6"
+  version "0.0.20"
+  sha256 "556361e779f0996f217c4c0ade0a9b70e0daf62df1b2c18947f6a08a3bb93795"
 
   url "https://github.com/tokuhirom/sakpilot/releases/download/v#{version}/SakPilot-darwin-universal.zip"
   name "SakPilot"
