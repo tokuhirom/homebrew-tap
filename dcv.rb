@@ -5,21 +5,21 @@
 class Dcv < Formula
   desc "Docker Compose Viewer - A TUI tool for monitoring Docker Compose applications"
   homepage "https://github.com/tokuhirom/dcv"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/tokuhirom/dcv/releases/download/v0.4.0/dcv_darwin_amd64.tar.gz"
-      sha256 "4d5ea8bd1284ee387aa366a0bcaad35a4fcd6485327d0c2b9c210d1ac66b2b7a"
+      url "https://github.com/tokuhirom/dcv/releases/download/v0.4.1/dcv_darwin_amd64.tar.gz"
+      sha256 "dc2fd284247e191e2422a816866380b10a0d88115177ff174c9a8d8ffcc82341"
 
       define_method(:install) do
         bin.install "dcv"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/tokuhirom/dcv/releases/download/v0.4.0/dcv_darwin_arm64.tar.gz"
-      sha256 "9b0b17299db089e76a7ed2945506161991859c15f9bb5d311457f8772ad964a1"
+      url "https://github.com/tokuhirom/dcv/releases/download/v0.4.1/dcv_darwin_arm64.tar.gz"
+      sha256 "57362be1ccc9facbd81bae6d9facfa5cc4cae9fbff202164f80cfc01fa38448a"
 
       define_method(:install) do
         bin.install "dcv"
@@ -29,15 +29,15 @@ class Dcv < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tokuhirom/dcv/releases/download/v0.4.0/dcv_linux_amd64.tar.gz"
-      sha256 "f06fda3405064ea444a27d9d8757bfcce39f56ebef0179c9a02f542c1e654a96"
+      url "https://github.com/tokuhirom/dcv/releases/download/v0.4.1/dcv_linux_amd64.tar.gz"
+      sha256 "9914be192c9a24b0d52ad6fb2b07926a845c8e1801513cbc393ade29295de1c4"
       define_method(:install) do
         bin.install "dcv"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tokuhirom/dcv/releases/download/v0.4.0/dcv_linux_arm64.tar.gz"
-      sha256 "f6b96b3c6e634b4a3034db3b2a8b8c2ccba5ed161f85602bebb4571fedd8075d"
+      url "https://github.com/tokuhirom/dcv/releases/download/v0.4.1/dcv_linux_arm64.tar.gz"
+      sha256 "d03480f95cccc2148620be911dd72539fb87d1b15dd7ed72c75b5874233f443c"
       define_method(:install) do
         bin.install "dcv"
       end
